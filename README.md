@@ -17,4 +17,4 @@
 ![git](img/examen_final.png)
 
 ## Good luck
-*I hope that you can find very usefull this repository to learn about networking 🚀*
+*I hope that you can find very useful this repository to learn about networking 🚀*
